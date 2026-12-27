@@ -16,7 +16,7 @@ export default function Navbar() {
       >
         <Link to="/" onClick={closeMenu} aria-label={`${company.name} home`} className="flex items-center">
           <img
-            src="/milz-logo-new.jpg"
+            src={`${import.meta.env.BASE_URL}milz-logo-new.jpg`}
             alt={`${company.name} logo`}
             className="h-[66px] w-[66px] rounded-lg object-cover"
           />

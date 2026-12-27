@@ -9,7 +9,11 @@ export default function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.25fr_0.75fr_1fr]">
           <div>
             <Link to="/" aria-label={`${company.name} home`} className="inline-flex items-center gap-3">
-              <img src="/milz-logo-new.jpg" alt={`${company.name} logo`} className="h-16 w-16 rounded-lg object-cover" />
+              <img
+                src={`${import.meta.env.BASE_URL}milz-logo-new.jpg`}
+                alt={`${company.name} logo`}
+                className="h-16 w-16 rounded-lg object-cover"
+              />
               <span className="font-display text-sm font-extrabold leading-tight">
                 MILZ LOGISTICS
                 <span className="block text-[10px] font-semibold tracking-[0.12em] text-slate-400">
